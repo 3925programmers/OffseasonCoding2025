@@ -1,0 +1,27 @@
+{
+  "location": {
+    "front": 16.794,
+    "left": -16.794
+  },
+  "absoluteEncoderOffset": -0.471923828125,
+  "drive": {
+    "type": "krakenx60",
+    "id": 4,
+    "canbus": "canivore"
+  },
+  "angle": {
+    "type": "krakenx60",
+    "id": 5,
+    "canbus": "canivore"
+  },
+  "encoder": {
+    "type": "cancoder",
+    "id": 6,
+    "canbus": "canivore"
+  },
+  "inverted": {
+    "drive": false,
+    "angle": false
+  },
+  "absoluteEncoderInverted": false
+}
